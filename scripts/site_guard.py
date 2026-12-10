@@ -9,7 +9,7 @@ Checks every tracked *.html (and *.md for the text rules):
   2. No outside subresources: no <script src>, stylesheet, <img>, <iframe>,
      CSS url()/@import, or fetch() to http(s). The privacy panel promises that
      nothing loads from anywhere else.
-  3. Only the published contact address appears (hello@trishakunst.com).
+  3. Only the published contact address appears (trisha@trishakunst.com).
   4. Any page that mentions AP carries the College Board trademark notice.
   5. Basic page hygiene: lang, <title>, viewport meta, alt on every <img>.
   6. Resource pages (not the hub) link back to the hub ("/").
@@ -20,7 +20,7 @@ import re
 import subprocess
 import sys
 
-CONTACT = "hello@trishakunst.com"
+CONTACT = "trisha@trishakunst.com"
 AP_NOTICE = "is a trademark registered by the College Board"
 HUB_REPO = "tkunst.github.io"
 
